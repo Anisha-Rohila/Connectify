@@ -67,7 +67,6 @@ Connectify/
 │   ├── server.js
 │   ├── .env.example
 │   └── package.json
-├── docs/screenshots/
 ├── package.json                # convenience scripts for the whole repo
 └── README.md
 ```
