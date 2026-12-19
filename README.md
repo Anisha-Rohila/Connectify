@@ -179,7 +179,7 @@ All demo accounts share the password **`Demo@1234`** (or the value of `DEMO_PASS
 
 The sample conversations are between demo users, so log in as e.g. Aanya (chats with Rahul and Priya), Rahul (Aanya, Arjun) or Neha (Sneha) to see them. To see live features, open two browsers (or one normal and one private window) logged in as two different accounts.
 
-> These credentials are public and meant for local demos. Do not seed demo accounts into a production database.
+> These credentials are public and meant for local demos. 
 
 ## API overview
 
@@ -206,22 +206,4 @@ cd server && npm test
 ```
 22 tests cover validators, controllers (login, signup, reactions, send), the real Socket.IO server (authentication, presence, typing relay, last seen, delivered) and the seed script. Database calls are stubbed in these tests, so they do not need MongoDB.
 
-## Screenshots
 
-UI previews rendered from the actual client with demo-style data. Replace them with your own captures when you like.
-
-| | |
-|---|---|
-| ![Login](docs/screenshots/01-login.png) | ![Signup](docs/screenshots/02-signup.png) |
-| ![Dashboard](docs/screenshots/03-dashboard.png) | ![Typing indicator](docs/screenshots/04-typing-indicator.png) |
-| ![Emoji picker](docs/screenshots/05-emoji-picker.png) | ![Notification and unread](docs/screenshots/06-notification-unread.png) |
-| ![Tablet](docs/screenshots/07-tablet.png) | ![Mobile list](docs/screenshots/08-mobile-list.png) |
-
-## Notes and limitations
-- Image upload requires valid Cloudinary keys.
-- Presence uses an in-memory map, so run a single server instance (or add a Socket.IO adapter such as Redis to scale out).
-- Chat history is loaded in one request per conversation (no pagination yet).
-- Terms of Use / Privacy Policy text in the signup form is sample text for a demo project.
-
-## License
-Educational project. Add the license of your choice.
