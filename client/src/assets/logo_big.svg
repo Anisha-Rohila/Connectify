@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" fill="none">
+  <defs>
+    <linearGradient id="cg" x1="6" y1="4" x2="70" y2="76" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="8" width="64" height="64" rx="16" fill="url(#cg)"/>
+  <path d="M32 22c-10.5 0-19 7.2-19 16.2 0 4.6 2.3 8.8 6 11.7L17.5 58l8.3-4.2c2 .5 4.1.8 6.2.8 10.5 0 19-7.2 19-16.2S42.5 22 32 22Z" fill="#fff"/>
+  <circle cx="23.5" cy="38.5" r="3" fill="#8B5CF6"/><circle cx="32" cy="38.5" r="3" fill="#A855F7"/><circle cx="40.5" cy="38.5" r="3" fill="#8B5CF6"/>
+  <text x="80" y="53" font-family="Outfit, Arial, sans-serif" font-size="44" font-weight="700" fill="#F4F4F8">Connectify</text>
+</svg>
