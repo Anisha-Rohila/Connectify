@@ -7,6 +7,8 @@
 A full-stack real-time chat application built with React, Express, Socket.IO and MongoDB.
 
 </div>
+🔗 **Live Demo:** https://connectify-seven-murex.vercel.app
+
 
 ---
 
